@@ -81,7 +81,7 @@ Update this file after every session: status, what ran (exact command + result),
 
 ## Next actions (in order)
 
-1. Phase 7 (in progress): submission checklist `brain/11_...` — remaining steps are entrant-only (deploy, record, submit).
+1. **Entrant-only (agent-complete at v0.7.0):** follow `brain/11_submission_checklist.md` — deploy `app/`, record video, paste URLs, verify logged-in items, submit before 28 Feb 2027 23:59 UTC, keep demo online through judging.
 2. Phase 0 remainder (entrant, logged-in): verify §checklist (21 Feb deadline, writeup editor, GPU quota).
 3. Deploy `app/` to a static host (entrant step, instructions in `app/README.md`) — agent cannot create hosting accounts.
 4. Paste live demo URL into Kaggle notebook cell 1 + Writeup (entrant step).
@@ -100,6 +100,14 @@ Update this file after every session: status, what ran (exact command + result),
   by script), real Phase 3 numbers only, 3 entrant TODO URLs (demo/GitHub/video) marked.
 - `reports/video_script.md`: ≤3:00 storyboard (fresh input + edge case + economics/limitations)
   and recording checklist. Recording/uploading remains entrant step — not faked.
+
+### 2026-12-31 — Phase 7 complete (v0.7.0, agent scope)
+
+- `brain/11_submission_checklist.md`: ordered entrant-only steps (verify logged-in → deploy →
+  record → verify assumptions → finalise notebook on Kaggle → create+submit Writeup → hold online).
+- Final sweep verified: no data/secrets tracked (`git ls-files` grep clean), all JSON/notebooks
+  parse, `node --check` OK, writeup 844 words. Tags v0.1.0–v0.6.0 pushed; parent `.DS_Store`
+  modification is pre-existing noise, never staged.
 
 ### 2026-12-31 — Phase 4 complete locally (v0.4.0)
 

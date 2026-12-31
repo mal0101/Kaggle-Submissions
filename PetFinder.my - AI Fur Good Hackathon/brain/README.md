@@ -16,6 +16,7 @@ This folder is the single source of truth for staying on track. Read this index 
 | `08_status_decisions_and_unverified.md` | Living log: decisions locked, current status, blockers, NOT-VERIFIED checklist | Update after every session |
 | `09_local_workspace.md` | Repo layout, git state, env conventions, known gaps in sibling folders | When touching files/git |
 | `10_fundraising_mechanism_and_economics.md` | Who pays, money flow, safeguards, cost/1,000-users assumptions | Phases 2–6, writeup |
+| `11_submission_checklist.md` | Entrant-only deploy/record/submit steps, hard gates | Phase 7 / submission day |
 
 ## Evidence labels used across brain/
 
