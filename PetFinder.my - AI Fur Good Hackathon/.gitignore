@@ -1,0 +1,26 @@
+# Competition-local ignore rules (parent repo .gitignore is a stock Python template)
+# Secrets — never commit Kaggle credentials/tokens
+kaggle.json
+access_token
+.kaggle/
+.env
+
+# Data — starter datasets are downloaded locally / mounted on Kaggle, never committed
+data/petfinder-adoption-prediction/
+data/petfinder-pawpularity-score/
+data/*.zip
+data_synthetic/
+!data/README.md
+!data/.gitkeep
+
+# Kaggle / notebook artefacts
+**/.ipynb_checkpoints/
+
+# OS / editor noise (siblings tracked .DS_Store by accident — do not repeat)
+.DS_Store
+
+# Built model artefacts (no Git LFS configured in this repo; demo model must stay tiny or precomputed)
+*.pkl
+*.joblib
+*.onnx
+__pycache__/

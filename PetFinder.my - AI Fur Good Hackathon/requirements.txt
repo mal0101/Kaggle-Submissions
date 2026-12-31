@@ -1,0 +1,11 @@
+# petfinder conda env — Python 3.12.16 (conda create -n petfinder python=3.12 pandas numpy scikit-learn matplotlib nbconvert ipykernel, then pip install kaggle)
+# Verified 2026-12-31 via imports in env `petfinder`:
+pandas==3.1.0
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+nbconvert==7.17.1
+ipykernel==7.3.0
+# pip-only (not on conda defaults):
+kaggle==2.2.6
+tabulate==0.10.0
