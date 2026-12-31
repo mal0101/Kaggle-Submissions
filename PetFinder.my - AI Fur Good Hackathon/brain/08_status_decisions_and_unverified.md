@@ -81,7 +81,14 @@ Update this file after every session: status, what ran (exact command + result),
 
 ## Next actions (in order)
 
-1. Phase 0 remainder: verify §checklist items logged-in (21 Feb deadline on Timeline tab, writeup editor, GPU quota).
-2. Phase 1 follow-ups: text features (Description/Name), sentiment/metadata folders,
-   breed/colour label joins — Phase 3 feature work; decide pawpularity image-feature scope.
-3. Approve/lock concept scope (`03_...`) before Phase 2 economics.
+1. Phase 3 (in progress): text/sentiment features for adoption; image-stat features for
+   pawpularity (flags-alone ≈ dummy in Phase 1); bias slices by Type/Breed/Color.
+2. Phase 0 remainder (entrant, logged-in): verify §checklist (21 Feb deadline, writeup editor, GPU quota).
+
+### 2026-12-31 — Phase 2 complete (v0.2.0)
+
+- Mechanism frozen in `brain/10_...`; economics implemented in `src/economics.py` +
+  `src/run_phase2.py` → `reports/phase2_economics.md`; spot-checks asserted in-run
+  (e.g. 3%×$5 → 28.5 gifts, $142.50 gross, $129.82 net after labelled fee scenario).
+- Design cost $0.00/1,000 users/month under static+client-side assumptions (verify tier limits).
+  Wait-day midpoints + care-cost + conversion/gift/fees are labelled ASSUMPTIONS to verify.
