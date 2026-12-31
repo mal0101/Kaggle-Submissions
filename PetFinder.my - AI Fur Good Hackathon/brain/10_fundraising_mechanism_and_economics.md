@@ -23,4 +23,4 @@ Funding-goal sizing: `goal = assumed wait days(class) × assumed care $/day`. Wa
 ## Phase 3 inputs locked here
 
 - Adoption model output = predicted class → urgency + goal (above).
-- Pawpularity model output = appeal score + missing-flag fixes. NOTE Phase 1 finding: flags alone ≈ dummy on real data → Phase 3 must test image features before any uplift claim ships.
+- Pawpularity: **Phase 3 tested image stats — worse than flags-only, flags-only ≈ dummy. NO appeal-score model ships.** The 12 flags are used as a human photo checklist (missing-flag prompts) with no predictive claim. See `reports/phase3_models.md`.

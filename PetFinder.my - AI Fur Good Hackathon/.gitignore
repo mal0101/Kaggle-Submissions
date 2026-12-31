@@ -9,6 +9,7 @@ access_token
 data/petfinder-adoption-prediction/
 data/petfinder-pawpularity-score/
 data/*.zip
+data/cache/
 data_synthetic/
 !data/README.md
 !data/.gitkeep

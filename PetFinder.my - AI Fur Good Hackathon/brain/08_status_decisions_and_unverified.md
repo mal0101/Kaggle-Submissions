@@ -81,9 +81,19 @@ Update this file after every session: status, what ran (exact command + result),
 
 ## Next actions (in order)
 
-1. Phase 3 (in progress): text/sentiment features for adoption; image-stat features for
-   pawpularity (flags-alone ≈ dummy in Phase 1); bias slices by Type/Breed/Color.
+1. Phase 4 (in progress): static demo in `app/` — precomputed HGB predictions for sample
+   pets + distilled client-side logistic scorer for fresh inputs; checklist-only photo uplift.
 2. Phase 0 remainder (entrant, logged-in): verify §checklist (21 Feb deadline, writeup editor, GPU quota).
+
+### 2026-12-31 — Phase 3 complete (v0.3.0)
+
+- Adoption v2 (text stats + sentiment aggregates, codes cast categorical): RF 0.347→0.366 acc,
+  HGB 0.380→0.382 (Phase 1 HGB 0.383) — text/sentiment ≈ flat for HGB; report both, no inflated claim.
+- Pawpularity: flags-only RMSE 20.68 ≈ dummy 20.59; image-stats-only 20.90–21.09 and
+  flags+image 20.86–21.04 are WORSE. **Decision: no appeal-score model; flags = checklist only.**
+- Holdout HGB v2 slices: worst MAE Type=2 (1.046, n=1250), Color1=6 (1.088, n=114);
+  per-class recall [0.0, .343, .354, .128, .654] — class-0 never predicted (support 61 holdout).
+- Bug fixed: dense one-hot (`sparse_output=False`) required by HistGB once categoricals included. Full table: `reports/phase3_models.md`.
 
 ### 2026-12-31 — Phase 2 complete (v0.2.0)
 

@@ -60,7 +60,7 @@ def _preprocessor(numeric: list[str], categorical: list[str]) -> ColumnTransform
     if categorical:
         transformers.append(
             ("cat", Pipeline([("imp", SimpleImputer(strategy="most_frequent")),
-                              ("oh", OneHotEncoder(handle_unknown="ignore"))]), categorical)
+                              ("oh", OneHotEncoder(handle_unknown="ignore", sparse_output=False))]), categorical)
         )
     return ColumnTransformer(transformers)
 
