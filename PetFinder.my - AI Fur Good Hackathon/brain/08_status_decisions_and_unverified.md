@@ -81,7 +81,7 @@ Update this file after every session: status, what ran (exact command + result),
 
 ## Next actions (in order)
 
-1. Phase 6 (in progress): writeup draft + video script (entrant records/uploads video; agent cannot).
+1. Phase 7 (in progress): submission checklist `brain/11_...` — remaining steps are entrant-only (deploy, record, submit).
 2. Phase 0 remainder (entrant, logged-in): verify §checklist (21 Feb deadline, writeup editor, GPU quota).
 3. Deploy `app/` to a static host (entrant step, instructions in `app/README.md`) — agent cannot create hosting accounts.
 4. Paste live demo URL into Kaggle notebook cell 1 + Writeup (entrant step).
@@ -93,6 +93,13 @@ Update this file after every session: status, what ran (exact command + result),
   locally via nbconvert: **0 error cells**. Key outputs match Phase 3 (HGB acc 0.381/MAE 0.985;
   pawpularity flags+image RMSE 20.88 vs dummy 20.59; holdout acc 0.384).
 - Entrant TODO marked in notebook cell 1: paste live demo URL before submitting.
+
+### 2026-12-31 — Phase 6 complete (v0.6.0)
+
+- `reports/writeup_draft.md`: BEGIN/END delimited paste-ready text, **844 words** (≤1,500 verified
+  by script), real Phase 3 numbers only, 3 entrant TODO URLs (demo/GitHub/video) marked.
+- `reports/video_script.md`: ≤3:00 storyboard (fresh input + edge case + economics/limitations)
+  and recording checklist. Recording/uploading remains entrant step — not faked.
 
 ### 2026-12-31 — Phase 4 complete locally (v0.4.0)
 
