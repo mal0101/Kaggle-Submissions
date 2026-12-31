@@ -1,0 +1,11 @@
+body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 1000px; padding: 0 1rem; line-height: 1.45; }
+header p.warn { background: #fff3cd; padding: .6rem 1rem; border-radius: .5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
+.card { border: 1px solid #ddd; border-radius: .75rem; padding: 1rem; }
+.card button { margin-top: .5rem; }
+.checkout { margin-top: 1rem; border: 2px dashed #888; padding: 1rem; border-radius: .75rem; background: #f8f9fa; }
+form { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .75rem; }
+form label { display: flex; flex-direction: column; gap: .25rem; }
+form .wide { grid-column: 1 / -1; }
+.flags { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+footer { margin-top: 2rem; color: #444; }

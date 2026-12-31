@@ -81,9 +81,19 @@ Update this file after every session: status, what ran (exact command + result),
 
 ## Next actions (in order)
 
-1. Phase 4 (in progress): static demo in `app/` — precomputed HGB predictions for sample
-   pets + distilled client-side logistic scorer for fresh inputs; checklist-only photo uplift.
+1. Phase 5 (in progress): standalone Kaggle notebook at `notebooks/kaggle_submission.ipynb`.
 2. Phase 0 remainder (entrant, logged-in): verify §checklist (21 Feb deadline, writeup editor, GPU quota).
+3. Deploy `app/` to a static host (entrant step, instructions in `app/README.md`) — agent cannot create hosting accounts.
+
+### 2026-12-31 — Phase 4 complete locally (v0.4.0)
+
+- `src/export_demo.py` trained distilled logistic (numeric features): CV acc 0.3405/MAE 1.1137
+  vs full HGB 0.382/0.987 — UI labels it a preview. Exported `app/model.json` + `app/data.json`
+  (60 pets stratified by predicted class, coded fields only, no PetID/Name/Description).
+- Static app (`index.html/style.css/app.js`): pet cards + simulated checkout, fresh-input
+  in-browser scorer, photo checklist with no-score disclaimer, limitations footer.
+- Verified: `node --check app.js` OK; scorer math finite on median row; local http serve
+  returns 200 for index/js/data/model. Deployment to a public host remains entrant step.
 
 ### 2026-12-31 — Phase 3 complete (v0.3.0)
 

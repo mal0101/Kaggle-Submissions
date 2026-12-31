@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Fur Good — Sponsor-a-Pet Demo (Simulated Payments)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AI Fur Good — Sponsor-a-Pet (demo)</h1>
+  <p>Predicted care wait from a PetFinder.my-trained model sizes each funding goal. Static demo: predictions precomputed or scored in your browser. <strong>Payments are simulated — no real money moves.</strong></p>
+  <p class="warn">Demo safeguards: no real payment endpoint, no accounts, nothing you type leaves this page. A live deployment must add server-side rate limiting (see Limitations).</p>
+</header>
+
+<section>
+  <h2>Sponsorable pets (precomputed model predictions)</h2>
+  <div id="pets" class="grid">Loading sample pets…</div>
+  <div id="checkout" class="checkout" hidden>
+    <strong>SIMULATED CHECKOUT</strong> <span id="checkout-text"></span>
+    <br><small>This mock panel demonstrates the flow only. No card details are collected or sent anywhere.</small>
+    <button id="checkout-close" type="button">Close</button>
+  </div>
+</section>
+
+<section>
+  <h2>Try a fresh pet (client-side preview scorer)</h2>
+  <p>Lightweight logistic preview (CV accuracy ≈0.34 — below the full notebook model ≈0.38; same features, simpler math). Full validation in the Kaggle notebook.</p>
+  <form id="fresh-form">
+    <label>Type code <input name="Type" type="number" value="1" required></label>
+    <label>Age (months) <input name="Age" type="number" min="0" value="6" required></label>
+    <label>Gender code <input name="Gender" type="number" value="1"></label>
+    <label>Color1 code <input name="Color1" type="number" value="1"></label>
+    <label>Fee <input name="Fee" type="number" min="0" value="0"></label>
+    <label>Photo count <input name="PhotoAmt" type="number" min="0" value="3"></label>
+    <label>Pet name (optional) <input name="petName" type="text"></label>
+    <label class="wide">Description (optional, scored locally for length only)
+      <textarea name="description" rows="3"></textarea></label>
+    <button type="submit">Predict wait (in-browser)</button>
+  </form>
+  <p id="fresh-result" aria-live="polite"></p>
+</section>
+
+<section>
+  <h2>Photo checklist (advice only — no appeal-score model)</h2>
+  <p>Phase 3 finding: the 12 Pawpularity flags and simple image stats do <em>not</em> beat a dummy baseline, so this demo makes no score claim. Tick what your photo already has:</p>
+  <div id="flags" class="flags"></div>
+  <p id="flags-result" aria-live="polite">Tick flags to see missing prompts.</p>
+</section>
+
+<footer>
+  <h2>Limitations (from Phase 3 validation)</h2>
+  <ul>
+    <li>Model predicts adoption-speed class (0–4); class 0 (same-day) holdout recall was 0.0 — treat “fast” predictions as low-confidence.</li>
+    <li>Funding goals use labelled Phase 2 assumptions (wait-day midpoints × care cost/day) — scenarios, not quotes.</li>
+    <li>Design cost target: $0/month per 1,000 users (static hosting + client-side scoring); verify host limits before live deployment.</li>
+    <li>Starter-data sample pets shown by coded fields only (no names/descriptions/photos). Demo only — judges: fresh-input form above is the testable path.</li>
+  </ul>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
